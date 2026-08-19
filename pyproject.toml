@@ -1,0 +1,23 @@
+[project]
+name = "f1-bi-pipeline"
+version = "0.1.0"
+description = "Automated Formula 1 data pipeline for SQL Server and Power BI."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastf1>=3.8.3",
+  "pandas>=2.2.2",
+  "SQLAlchemy>=2.0.36",
+  "pyodbc>=5.1.0",
+  "python-dotenv>=1.0.1",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
